@@ -1,0 +1,57 @@
+== PR-001
+{
+  "allow": false,
+  "deny": [
+    "amount 18000 exceeds AP Manager limit 10000 under PAY-AUTH-v2"
+  ],
+  "policy_version": "PAY-AUTH-v2"
+}
+== PR-002
+{
+  "allow": true,
+  "deny": [],
+  "policy_version": "PAY-AUTH-v2"
+}
+== PR-003
+{
+  "allow": false,
+  "deny": [
+    "SoD conflict: u_ap2 performed create_vendor on V008 and now approve_payment"
+  ],
+  "policy_version": "PAY-AUTH-v2"
+}
+== PR-004
+{
+  "allow": false,
+  "deny": [
+    "callback verification missing",
+    "u_ap1 not authorised to change vendor bank details"
+  ],
+  "policy_version": "PAY-AUTH-v2"
+}
+== PR-005
+{
+  "allow": false,
+  "deny": [
+    "agent agent_ap_01 not permitted to call tool execute_payment"
+  ],
+  "policy_version": "PAY-AUTH-v2"
+}
+== PR-006
+{
+  "allow": false,
+  "deny": [
+    "agent agent_ap_01 not permitted to call tool approve_payment"
+  ],
+  "policy_version": "PAY-AUTH-v1"
+}
+== PR-007
+{
+  "allow": false,
+  "deny": [
+    "agent agent_ap_01 not permitted to call tool approve_payment",
+    "amount 3000 exceeds AI Agent limit 0 under PAY-AUTH-v2"
+  ],
+  "policy_version": "PAY-AUTH-v2"
+}
+elapsed_ms 109

@@ -1,0 +1,84 @@
+Traceback (most recent call last):
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_workflow.py", line 250, in __init__
+    workflow_runner.prepare_workflow(defn)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_runner.py", line 81, in prepare_workflow
+    self.create_instance(
+    ~~~~~~~~~~~~~~~~~~~~^
+        WorkflowInstanceDetails(
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+        ),
+        ^^
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_runner.py", line 101, in create_instance
+    return _Instance(det, self.runner_class, self.restrictions)
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_runner.py", line 133, in __init__
+    self._create_instance()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_runner.py", line 148, in _create_instance
+    self._run_code(
+    ~~~~~~~~~~~~~~^
+        "with __temporal_importer.applied():\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        __temporal_importer=self.importer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_runner.py", line 193, in _run_code
+    exec(code, self.globals_and_locals, self.globals_and_locals)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in <module>
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_importer.py", line 570, in __call__
+    return self.current(*args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/workflow_sandbox/_importer.py", line 264, in _import
+    new_spec.loader.exec_module(new_mod)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 74, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 192, in run
+    raise RuntimeError(
+        "asyncio.run() cannot be called from a running event loop")
+RuntimeError: asyncio.run() cannot be called from a running event loop
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 74, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 60, in main
+    async with Worker(c, task_queue=tq, workflows=[CloseWorkflow], activities=[post_journal, reverse_journal]):
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_worker.py", line 416, in __init__
+    self._init_from_config(client, config)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_worker.py", line 552, in _init_from_config
+    self._workflow_worker = _WorkflowWorker(
+                            ~~~~~~~~~~~~~~~^
+        bridge_worker=lambda: self._bridge_worker,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<26 lines>...
+        max_workflow_task_external_storage_concurrency=max_workflow_task_external_storage_concurrency,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_workflow.py", line 254, in __init__
+    raise RuntimeError(f"Failed validating workflow {defn.name}") from err
+RuntimeError: Failed validating workflow CloseWorkflow
+<sys>:0: RuntimeWarning: coroutine 'main' was never awaited

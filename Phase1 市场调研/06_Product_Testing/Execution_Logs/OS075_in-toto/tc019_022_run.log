@@ -1,0 +1,18 @@
+# run 2026-12-09T14:39:55Z in-toto 3.1.0 (repo commit e352b43)
+=== A_clean
+RESULT: exit=0 => PASS
+=== TC019_missing_approval
+(in-toto-verify) LinkNotFoundError: Step 'approve' requires '1' link metadata file(s), found '0'.
+RESULT: exit=1 => FAIL
+=== TC020_tampered_after_approval
+['approval.json', 'draft.json']
+Queue after 'MATCH approval.json WITH PRODUCTS FROM approve':
+['draft.json']
+
+RESULT: exit=1 => FAIL
+=== TC021_claimed_success_no_erp_effect
+(in-toto-verify) BadReturnValueError: Got non-zero return value '1' from command '['python3', 'check_erp.py']'.
+RESULT: exit=1 => FAIL
+=== TC022_approval_signed_by_agent
+(in-toto-verify) LinkNotFoundError: Step 'approve' requires '1' link metadata file(s), found '0'.
+RESULT: exit=1 => FAIL

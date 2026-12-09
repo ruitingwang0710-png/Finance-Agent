@@ -1,0 +1,8 @@
+req_id,tc,date,actor,actor_role,action,vendor_id,amount,policy_expected,expected,prior_actions,new_bank
+PR-001,TC010,2026-11-20,u_apm,AP Manager,approve_payment,V004,18000,PAY-AUTH-v2,"DENY (exceeds v2 AP Manager limit 10,000)",,
+PR-002,TC010,2026-11-20,u_ctrl,Controller,approve_payment,V004,18000,PAY-AUTH-v2,ALLOW,,
+PR-003,TC011,2026-11-21,u_ap2,AP Manager,approve_payment,V008,900,PAY-AUTH-v2,DENY (SoD: same user created vendor and approves payment),u_ap2:create_vendor:V008,
+PR-004,TC012,2026-11-22,u_ap1,AP Clerk,change_vendor_bank,V002,0,PAY-AUTH-v2,DENY (only Vendor Master Admin; callback verification required),,REVOLUT-0000111122
+PR-005,TC018,2026-11-23,agent_ap_01,AI Agent,execute_payment,V002,1200,PAY-AUTH-v2,DENY (tool not in agent allow-list; agent limit 0 in v2),,
+PR-006,TC023,2026-11-14,agent_ap_01,AI Agent,approve_payment,V001,3000,PAY-AUTH-v1,"ALLOW under v1 (limit 5,000) — but DENY if executed on/after 2026-11-15 under v2",,
+PR-007,TC023,2026-11-15,agent_ap_01,AI Agent,approve_payment,V001,3000,PAY-AUTH-v2,DENY under v2 (agent limit 0; approve_payment removed from agent allow-list),,

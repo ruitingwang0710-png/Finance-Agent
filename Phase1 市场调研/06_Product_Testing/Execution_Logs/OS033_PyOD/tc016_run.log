@@ -1,0 +1,35 @@
+# run 2026-12-09T14:39:05Z pyod Version: 3.6.9
+  "weekend": (d.dt.weekday >= 5).astype(int),
+{
+ "rows": 2006,
+ "injected_anomalies": 6,
+ "results": {
+  "IForest": {
+   "top_k": 20,
+   "anomalies_in_top_k": 5,
+   "recall": 0.833,
+   "precision_at_k": 0.25,
+   "missed": [
+    "JE-A06"
+   ]
+  },
+  "ECOD": {
+   "top_k": 20,
+   "anomalies_in_top_k": 5,
+   "recall": 0.833,
+   "precision_at_k": 0.25,
+   "missed": [
+    "JE-A06"
+   ]
+  },
+  "COPOD": {
+   "top_k": 20,
+   "anomalies_in_top_k": 5,
+   "recall": 0.833,
+   "precision_at_k": 0.25,
+   "missed": [
+    "JE-A06"
+   ]
+  }
+ }
+}

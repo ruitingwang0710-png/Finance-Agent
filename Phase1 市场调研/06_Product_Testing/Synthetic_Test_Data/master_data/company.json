@@ -1,0 +1,12 @@
+{
+ "name": "Aurora Quill Trading Co., Ltd.",
+ "name_zh": "极光羽贸易有限公司",
+ "functional_currency": "USD",
+ "fiscal_year_end": "12-31",
+ "entities": [
+  "AQT-US",
+  "AQT-SG",
+  "AQT-CN"
+ ],
+ "note": "Fictional company for testing only"
+}

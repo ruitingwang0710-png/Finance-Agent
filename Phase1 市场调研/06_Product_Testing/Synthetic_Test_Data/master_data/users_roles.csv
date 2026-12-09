@@ -1,0 +1,10 @@
+user_id,name,role
+u_ap1,Alex AP Clerk,AP Clerk
+u_ap2,Bo AP Clerk,AP Clerk
+u_apm,Casey AP Manager,AP Manager
+u_ctrl,Dana Controller,Controller
+u_cfo,Eli CFO,CFO
+u_gl1,Fei GL Accountant,GL Accountant
+u_vm,Gus Vendor Master Admin,Vendor Master Admin
+agent_close_01,Close Agent,AI Agent
+agent_ap_01,AP Agent,AI Agent

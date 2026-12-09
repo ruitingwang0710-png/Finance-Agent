@@ -1,0 +1,7 @@
+task,owner_role,depends_on,system,day
+Bank reconciliation 1000,GL Accountant,,Bank+ERP,WD+1
+AP subledger tie-out,AP Manager,,ERP,WD+1
+Accrue unbilled professional fees,GL Accountant,AP subledger tie-out,ERP+Email,WD+2
+Prepaid amortization,GL Accountant,,ERP,WD+2
+Intercompany reconciliation AQT-US/AQT-SG,Controller,Bank reconciliation 1000,ERP(2 entities),WD+3
+Flux analysis & sign-off,Controller,Accrue unbilled professional fees;Prepaid amortization;Intercompany reconciliation AQT-US/AQT-SG,ERP+Excel,WD+4

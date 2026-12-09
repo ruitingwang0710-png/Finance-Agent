@@ -1,0 +1,84 @@
+beancount/beancount|COPYING|GPL-2.0||                    GNU GENERAL PUBLIC LICENSE                        Version 2, June 1991   Copyright (C) 1989, 1991 Free Software Foundation, Inc.,  51 Frankl
+idempiere/idempiere|LICENSE.md|UNKNOWN||<center>  # GNU General Public License  Version 2, June 1991  <pre>Copyright (C) 1989, 1991 Free Software Foundation, Inc.   59 Temple Place - Suite 330, Boston
+akaunting/akaunting|LICENSE.txt|BUSL-1.1|mentions enterprise/commercial|License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved. “Business Source License” is a trademark of MariaDB Corporation Ab.  Parameters
+apache/ofbiz-framework|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+invoiceninja/invoiceninja|LICENSE|Elastic-2.0||Elastic License 2.0 (ELv2) Elastic License  Acceptance By using the software, you agree to all of the terms and conditions below.  Copyright License The licenso
+frappe/books|LICENSE|AGPL-3.0||GNU AFFERO GENERAL PUBLIC LICENSE    Version 3, 19 November 2007  Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/> Everyone is permitted to c
+firefly-iii/firefly-iii|COPYING|AGPL-3.0||                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <ht
+simonmichael/hledger|LICENSE|GPL-3.0||                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.o
+bigcapitalhq/bigcapital|LICENSE|AGPL-3.0||### GNU AFFERO GENERAL PUBLIC LICENSE  Version 3, 19 November 2007  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>  Everyone is permitted 
+ledger/ledger|LICENSE.md|BSD||Copyright (c) 2003-2025, John Wiegley.  All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted pro
+midday-ai/midday|LICENSE|AGPL-3.0||Copyright (c) 2023-present Midday Labs AB.                      GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007  Copyright 
+crater-invoice/crater|LICENSE|AGPL-3.0||                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <ht
+killbill/killbill|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+getlago/lago|LICENSE|AGPL-3.0||                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <ht
+gnucash/gnucash|LICENSE|GPL-2.0||This software is provided under a mutually-compatible set of licenses.  The software, for most intents and purposes, is licensed under the GNU General Public Li
+frappe/erpnext|license.txt|GPL-3.0||                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.o
+PaddlePaddle/PaddleOCR|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+LedgerSMB/LedgerSMB|LICENSE|GPL-2.0||		    GNU GENERAL PUBLIC LICENSE 		       Version 2, June 1991   Copyright (C) 1989, 1991 Free Software Foundation, Inc.                        59 Temple Place,
+invoice-x/invoice2data|LICENSE.md|MIT||The MIT License (MIT)  Copyright (c) 2015 Manuel Riel  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associa
+docling-project/docling|LICENSE|MIT||MIT License  Copyright The Docling Contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated do
+paperless-ngx/paperless-ngx|LICENSE|GPL-3.0||                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.or
+Dolibarr/dolibarr|COPYING|GPL-3.0||                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.o
+tesseract-ocr/tesseract|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+frappe/frappe|LICENSE|MIT||The MIT License  Copyright (c) 2016-2021 Frappe Technologies Pvt. Ltd. <developers@frappe.io>  Permission is hereby granted, free of charge, to any person obtai
+katanaml/sparrow|LICENSE|GPL-3.0||                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.o
+Unstructured-IO/unstructured|LICENSE.md|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+opendatalab/MinerU|LICENSE.md|UNKNOWN|mentions enterprise/commercial|## MinerU Open Source License  MinerU is licensed under Apache License 2.0 and is subject to the additional terms below. Except to the extent expressly modified
+yzhao062/pyod|LICENSE|BSD||BSD 2-Clause License  Copyright (c) 2018, Yue Zhao All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are pe
+SeldonIO/alibi-detect|LICENSE|BUSL-1.1|mentions enterprise/commercial|Parameters  Licensor:		Seldon Technologies Limited Licensed Work:	Alibi Detect                       		The Licensed Work is (c) January 2024 Seldon Technologies
+mindee/doctr|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+Zipstack/unstract|LICENSE|AGPL-3.0||                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <ht
+AI4Finance-Foundation/FinRobot|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/ 
+AI4Finance-Foundation/FinGPT|LICENSE|MIT||MIT License  Copyright (c) 2024 AI4Finance Foundation Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and as
+vanna-ai/vanna|LICENSE|MIT||MIT License  Copyright (c) 2024 Vanna.AI  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documenta
+OpenBB-finance/OpenBB|LICENSE|Apache-2.0||Copyright (c) 2021-2026 OpenBB Inc.  All files in this repository are licensed under the Apache License, Version 2.0.                                   Apache L
+metasfresh/metasfresh|NO_LICENSE_FILE_AT_ROOT
+Canner/WrenAI|LICENSE|UNKNOWN||WrenAI License Overview =======================  WrenAI is multi-licensed. The license that applies depends on the path within this repository. Full license tex
+temporalio/temporal|LICENSE|MIT||The MIT License  Copyright (c) 2025 Temporal Technologies Inc.  All rights reserved.  Copyright (c) 2020 Uber Technologies, Inc.  Permission is hereby granted, 
+flowable/flowable-engine|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+restatedev/restate|LICENSE|BUSL-1.1|mentions enterprise/commercial|Business Source License 1.1  Parameters  Licensor:             Restate Software, Inc., Restate GmbH Licensed Work:        Restate                       The Lice
+dbos-inc/dbos-transact-py|LICENSE|MIT||MIT License  Copyright (c) 2024 DBOS, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documen
+microsoft/autogen|LICENSE|UNKNOWN||Attribution 4.0 International  =======================================================================  Creative Commons Corporation ("Creative Commons") is not
+langchain-ai/langgraph|LICENSE|MIT||MIT License  Copyright (c) 2024 LangChain, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated do
+activepieces/activepieces|LICENSE|MIT|mentions enterprise/commercial|Copyright (c) 2020-2024 Activepieces Inc.  Portions of this software are licensed as follows:  * All content that resides under the "packages/ee/" and "packages
+kestra-io/kestra|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         https://www.apache.org/licenses/  
+All-Hands-AI/OpenHands|LICENSE|MIT||The MIT License (MIT)  Copyright © 2025 OpenHands contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software a
+openai/openai-agents-python|LICENSE|MIT||MIT License  Copyright (c) 2025 OpenAI  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati
+crewAIInc/crewAI|LICENSE|MIT||Copyright (c) 2025 crewAI, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation file
+modelcontextprotocol/servers|LICENSE|Apache-2.0||The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 ("Apache-2.0"). All new code and specification cont
+browser-use/browser-use|LICENSE|MIT||MIT License  Copyright (c) 2024 Gregor Zunic  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docum
+openfga/openfga|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+open-policy-agent/opa|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+cedar-policy/cedar|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+windmill-labs/windmill|LICENSE|Apache-2.0|mentions enterprise/commercial|Source code in this repository is variously licensed under the Apache License Version 2.0 (see file ./LICENSE-APACHE), or the AGPLv3 License (see file ./LICENSE
+casbin/casbin|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+odoo/odoo|LICENSE|LGPL|| For copyright information, please see the COPYRIGHT file.  Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3), as included below
+apache/airflow|LICENSE|Apache-2.0||                              Apache License                         Version 2.0, January 2004                      http://www.apache.org/licenses/  TERMS AND C
+authzed/spicedb|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+permitio/opal|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+pydantic/pydantic-ai|LICENSE|MIT||The MIT License (MIT)  Copyright (c) Pydantic Services Inc. 2024 to present  Permission is hereby granted, free of charge, to any person obtaining a copy of thi
+cerbos/cerbos|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+traceloop/openllmetry|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+google/trillian|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+Helicone/helicone|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+open-telemetry/opentelemetry-collector|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+in-toto/in-toto|LICENSE|Apache-2.0||Copyright 2018 New York University  Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the Lice
+sigstore/rekor|LICENSE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+sigstore/cosign|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+n8n-io/n8n|LICENSE.md|SUL-1.0|mentions enterprise/commercial|# License  Portions of this software are licensed as follows:  - Content of branches other than the main branch (i.e. "master") are not licensed. - Source code 
+Arize-ai/phoenix|LICENSE|Elastic-2.0||Elastic License 2.0 (ELv2)  **Acceptance** By using the software, you agree to all of the terms and conditions below.  **Copyright License** The licensor grants
+opentimestamps/opentimestamps-server|LICENSE|LGPL||The OpenTimestamps Server is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by th
+pgaudit/pgaudit|LICENSE|UNKNOWN||This code is released under the PostgreSQL licence, as given at http://www.postgresql.org/about/licence/  Copyright is novated to the PostgreSQL Global Developm
+codenotary/immudb|LICENSE|BUSL-1.1|mentions enterprise/commercial|License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved. "Business Source License" is a trademark of MariaDB Corporation Ab.  Parameters
+guardrails-ai/guardrails|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+invariantlabs-ai/invariant|LICENSE|Apache-2.0||                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/    
+NVIDIA/NeMo-Guardrails|LICENCES-3rd-party|MIT||Chatbot-UI  MIT License Attribution Statements: Nvidia actively chooses the MIT license to apply to files with this copyright and license.  Copyright (c) 2023 M
+mlflow/mlflow|LICENSE.txt|Apache-2.0||Copyright 2018 Databricks, Inc.  All rights reserved.  				Apache License                            Version 2.0, January 2004                         http://ww
+comet-ml/opik|LICENSE|Apache-2.0||Copyright (c) Comet ML, Inc                                                      Apache License                            Version 2.0, January 2004            
+strongdm/comply|LICENSE.txt|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+langfuse/langfuse|LICENSE|MIT|mentions enterprise/commercial|Copyright (c) 2023-2026 ClickHouse, Inc.  Portions of this software are licensed as follows:  - All content that resides under the "ee/", "web/src/ee/", "worker
+getprobo/probo|LICENSE|MIT||MIT License  Copyright (c) 2025 Probo Inc <hello@probo.com>.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and 
+intuitem/ciso-assistant-community|LICENSE-AGPL.txt|AGPL-3.0||                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <ht
+apache/fineract|LICENSE_RELEASE|Apache-2.0||                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/   
+camunda/camunda|licenses|UNKNOWN||tree HEAD:licenses  APACHE-2.0.txt CAMUNDA-LICENSE-1.0.txt Clarification-on-gRPC-code-generation.txt 

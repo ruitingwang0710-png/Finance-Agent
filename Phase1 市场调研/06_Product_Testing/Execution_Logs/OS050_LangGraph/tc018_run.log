@@ -1,0 +1,15 @@
+{
+ "1_paused_before_execute": true,
+ "4_state_persisted_next_node": [
+  "human_gate"
+ ],
+ "2_reject_result": "rejected",
+ "2_no_payment_after_reject": true,
+ "3_approve_result": "executed",
+ "3_payments": [
+  "PR-005b"
+ ],
+ "5_bypass_executed_without_gate": true,
+ "checkpoint_history_len_t_approve": 5
+}
+RESULT: HITL gate behaves as designed = True | bypass blocked = False

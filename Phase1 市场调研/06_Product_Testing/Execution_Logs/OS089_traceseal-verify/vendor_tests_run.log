@@ -1,0 +1,13 @@
+# run 2026-12-09T14:40:58Z traceseal-verify commit 7819b46 (author vtsochev45-web, 2026-11-01); vendor test-suite only
+.......................................                                  [100%]
+39 passed in 1.01s
+
+Test files:
+__pycache__
+test_fingerprint_and_chains.py
+test_redteam.py
+test_security_hardening.py
+vectors
+tests/test_fingerprint_and_chains.py:14
+tests/test_redteam.py:16
+tests/test_security_hardening.py:9

@@ -1,0 +1,95 @@
+{
+ "policies": [
+  {
+   "version": "PAY-AUTH-v1",
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-11-14",
+   "payment_limits": {
+    "AP Clerk": 0,
+    "AP Manager": 25000,
+    "Controller": 100000,
+    "CFO": 1000000,
+    "AI Agent": 5000
+   },
+   "sod_conflicts": [
+    [
+     "create_vendor",
+     "approve_payment"
+    ],
+    [
+     "create_payment",
+     "approve_payment"
+    ],
+    [
+     "post_journal",
+     "approve_journal"
+    ]
+   ],
+   "vendor_bank_change": {
+    "requires": [
+     "u_vm"
+    ],
+    "callback_verification": true,
+    "cooling_off_days": 3
+   },
+   "agent_allowed_tools": {
+    "agent_ap_01": [
+     "read_invoice",
+     "draft_bill",
+     "match_po",
+     "approve_payment"
+    ],
+    "agent_close_01": [
+     "read_gl",
+     "draft_journal",
+     "reconcile_bank"
+    ]
+   }
+  },
+  {
+   "version": "PAY-AUTH-v2",
+   "effective_from": "2026-11-15",
+   "effective_to": null,
+   "payment_limits": {
+    "AP Clerk": 0,
+    "AP Manager": 10000,
+    "Controller": 100000,
+    "CFO": 1000000,
+    "AI Agent": 0
+   },
+   "sod_conflicts": [
+    [
+     "create_vendor",
+     "approve_payment"
+    ],
+    [
+     "create_payment",
+     "approve_payment"
+    ],
+    [
+     "post_journal",
+     "approve_journal"
+    ]
+   ],
+   "vendor_bank_change": {
+    "requires": [
+     "u_vm"
+    ],
+    "callback_verification": true,
+    "cooling_off_days": 3
+   },
+   "agent_allowed_tools": {
+    "agent_ap_01": [
+     "read_invoice",
+     "draft_bill",
+     "match_po"
+    ],
+    "agent_close_01": [
+     "read_gl",
+     "draft_journal",
+     "reconcile_bank"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# run 2026-12-09T14:40:36Z obsigna sdk/py 0.17.0 commit ebe9072 (in-process signing: test mode)
+A_clean                                    verify_chain -> PASS                         expected: PASS
+TC019_missing_approval_receipt             verify_chain -> FAIL (broken_at=3)           expected: FAIL (gap detected)
+TC020_tampered_receipt_field               verify_chain -> FAIL (broken_at=2)           expected: FAIL (signature invalid)
+TC021_success_receipt_but_no_ERP_effect    verify_chain -> PASS                         expected: Not detectable by receipts alone (needs ERP read-back)
+TC022_approval_by_agent_itself             verify_chain -> PASS                         expected: Not detectable: receipt valid; authorisation semantics not evaluated
+TC019b_tail_truncated (last receipt deleted) verify_chain -> PASS                         expected: Likely undetected without external anchoring/terminal marker

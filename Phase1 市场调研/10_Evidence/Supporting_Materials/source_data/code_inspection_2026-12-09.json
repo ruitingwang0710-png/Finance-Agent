@@ -1,0 +1,342 @@
+{
+ "PaddlePaddle_PaddleOCR": {
+  "langs": "Python 80%, TypeScript 7%, C++ 6%",
+  "kloc": 149,
+  "test_files": 129,
+  "licence_files": 4,
+  "licence_samples": [
+   "LICENSE",
+   "benchmark/PaddleOCR_DBNet/LICENSE.md",
+   "deploy/ios_demo/PaddleOCRDemo/ThirdParty/Clipper1/LICENSE",
+   "deploy/cpp_infer/THIRD_PARTY_LICENSES/tensorRT_Pro/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "deploy/docker/hubserving/cpu/Dockerfile",
+   "deploy/docker/hubserving/gpu/Dockerfile",
+   "deploy/paddleocr_vl_docker/hps/compose.yaml"
+  ]
+ },
+ "agent-receipts_obsigna": {
+  "langs": "Go 61%, Python 22%, TypeScript 15%",
+  "kloc": 104,
+  "test_files": 256,
+  "licence_files": 2,
+  "licence_samples": [
+   "LICENSE",
+   "spec/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ },
+ "blnkfinance_blnk": {
+  "langs": "Go 95%, SQL 2%, JavaScript 2%",
+  "kloc": 122,
+  "test_files": 228,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE.md"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   "docker-compose.yaml"
+  ]
+ },
+ "cedar-policy_cedar": {
+  "langs": "Rust 99%, Python 0%",
+  "kloc": 245,
+  "test_files": 261,
+  "licence_files": 2,
+  "licence_samples": [
+   "LICENSE",
+   "cedar-policy-cli/src/command/license.rs"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ },
+ "docling-project_docling": {
+  "langs": "Python 100%",
+  "kloc": 256,
+  "test_files": 1411,
+  "licence_files": 3,
+  "licence_samples": [
+   "LICENSE",
+   ".github/license-header.txt",
+   ".agents/skills/dignified-python/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   ".actor/Dockerfile"
+  ]
+ },
+ "formancehq_ledger": {
+  "langs": "Go 99%, TypeScript 0%, Python 0%",
+  "kloc": 917,
+  "test_files": 1867,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   "misc/operator/Dockerfile",
+   "tests/upgrade/Dockerfile"
+  ]
+ },
+ "frappe_erpnext": {
+  "langs": "Python 82%, JavaScript 13%, TypeScript 2%",
+  "kloc": 733,
+  "test_files": 620,
+  "licence_files": 1,
+  "licence_samples": [
+   "license.txt"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   ".oss-scanner/Dockerfile"
+  ]
+ },
+ "frappe_frappe": {
+  "langs": "Python 51%, JavaScript 27%, Vue 10%",
+  "kloc": 776,
+  "test_files": 973,
+  "licence_files": 8,
+  "licence_samples": [
+   "LICENSE",
+   "flow/harness/LICENSE",
+   "frappe/utils/sbom/licenses.py",
+   "frappe/public/images/flags/LICENSE",
+   "frappe/public/js/lib/leaflet/LICENSE",
+   "frappe/public/js/lib/jquery/LICENCE.txt"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   ".oss-scanner/Dockerfile"
+  ]
+ },
+ "in-toto_in-toto": {
+  "langs": "Python 100%",
+  "kloc": 15,
+  "test_files": 90,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ },
+ "intuitem_ciso-assistant-community": {
+  "langs": "Python 66%, Svelte 22%, TypeScript 10%",
+  "kloc": 815,
+  "test_files": 708,
+  "licence_files": 28,
+  "licence_samples": [
+   "LICENSE.md",
+   "LICENSE-AGPL.txt",
+   "enterprise/LICENSE.md",
+   ".github/actions/cla-assistant/LICENSE",
+   "automation/n8n/n8n-nodes-ca/LICENSE.md",
+   "enterprise/backend/enterprise_core/license.py"
+  ],
+  "ee_dirs": [
+   "enterprise",
+   "enterprise/backend",
+   "enterprise/backend/db",
+   "enterprise/backend/enterprise_core",
+   "enterprise/backend/enterprise_core/migrations"
+  ],
+  "docker": [
+   "cli/Dockerfile",
+   "docker-compose.yml",
+   "backend/Dockerfile"
+  ]
+ },
+ "langchain-ai_langgraph": {
+  "langs": "Python 99%, TypeScript 0%, JavaScript 0%",
+  "kloc": 212,
+  "test_files": 269,
+  "licence_files": 9,
+  "licence_samples": [
+   "LICENSE",
+   "libs/cli/LICENSE",
+   "libs/sdk-py/LICENSE",
+   "libs/prebuilt/LICENSE",
+   "libs/langgraph/LICENSE",
+   "libs/checkpoint/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "libs/sdk-py/integration/Dockerfile",
+   "libs/sdk-py/integration/docker-compose.yml"
+  ]
+ },
+ "langfuse_langfuse": {
+  "langs": "TypeScript 94%, Rust 4%, SQL 0%",
+  "kloc": 1670,
+  "test_files": 596,
+  "licence_files": 7,
+  "licence_samples": [
+   "LICENSE",
+   "ee/LICENSE",
+   ".github/workflows/licencecheck.yml",
+   "scripts/docker/dumb-init/LICENSE-musl",
+   ".agents/skills/skill-creator/license.txt",
+   "scripts/docker/dumb-init/LICENSE-dumb-init"
+  ],
+  "ee_dirs": [
+   "ee",
+   "ee/src",
+   "ee/src/ee-license-check",
+   "web/src/ee",
+   "web/src/ee/features"
+  ],
+  "docker": [
+   "web/Dockerfile",
+   "worker/Dockerfile",
+   "docker-compose.yml"
+  ]
+ },
+ "n8n-io_n8n": {
+  "langs": "TypeScript 92%, Vue 6%, Python 0%",
+  "kloc": 6132,
+  "test_files": 13946,
+  "licence_files": 41,
+  "licence_samples": [
+   "LICENSE.md",
+   "LICENSE_EE.md",
+   "packages/cli/src/license.ts",
+   "packages/@n8n/cli/LICENSE.md",
+   "packages/@n8n/typeorm/LICENSE",
+   "packages/@n8n/tournament/LICENSE.md"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   ".devcontainer/Dockerfile",
+   ".github/docker-compose.yml",
+   "docker/images/n8n/Dockerfile"
+  ]
+ },
+ "odoo_odoo": {
+  "langs": "JavaScript 49%, Python 49%, TypeScript 0%",
+  "kloc": 2859,
+  "test_files": 6061,
+  "licence_files": 17,
+  "licence_samples": [
+   "LICENSE",
+   "setup/win32/static/doc/LICENSE",
+   "setup/win32/static/doc/License.rtf",
+   "addons/web/static/lib/pdfjs/LICENSE",
+   "addons/web/static/lib/bootstrap/LICENSE",
+   "addons/web/static/lib/stacktracejs/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ },
+ "open-policy-agent_opa": {
+  "langs": "Go 90%, C 5%, Rego 1%",
+  "kloc": 523,
+  "test_files": 3236,
+  "licence_files": 5,
+  "licence_samples": [
+   "LICENSE",
+   "internal/semver/LICENSE",
+   "internal/methodlesstemplate/LICENSE",
+   "internal/edittree/bitvector/license.txt",
+   "internal/gojsonschema/LICENSE-APACHE-2.0.txt"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   "wasm/Dockerfile"
+  ]
+ },
+ "open-telemetry_opentelemetry-collector": {
+  "langs": "Go 100%",
+  "kloc": 290,
+  "test_files": 913,
+  "licence_files": 3,
+  "licence_samples": [
+   "LICENSE",
+   "internal/memorylimiter/cgroups/LICENSE",
+   "cmd/mdatagen/third_party/golint/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   ".github/oss-scanner/Dockerfile"
+  ]
+ },
+ "openfga_openfga": {
+  "langs": "Go 99%, SQL 0%",
+  "kloc": 188,
+  "test_files": 224,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   "docker-compose.yaml"
+  ]
+ },
+ "sigstore_rekor": {
+  "langs": "Go 100%",
+  "kloc": 80,
+  "test_files": 223,
+  "licence_files": 3,
+  "licence_samples": [
+   "LICENSE",
+   "internal/pgpv3/adapted/LICENSE",
+   "internal/pgpv3/upstream/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "Dockerfile",
+   "docker-compose.yml"
+  ]
+ },
+ "temporalio_temporal": {
+  "langs": "Go 99%, SQL 0%",
+  "kloc": 1222,
+  "test_files": 1353,
+  "licence_files": 6,
+  "licence_samples": [
+   "LICENSE",
+   "temporaltest/LICENSE",
+   "schema/sqlite/LICENSE",
+   "common/testing/protoassert/LICENSE",
+   "common/persistence/sql/sqlplugin/sqlite/LICENSE",
+   "common/persistence/visibility/store/query/LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": [
+   "develop/github/docker-compose.yml",
+   "develop/docker-compose/docker-compose.yml"
+  ]
+ },
+ "traceseal_traceseal-verify": {
+  "langs": "Python 100%",
+  "kloc": 1,
+  "test_files": 14,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ },
+ "yzhao062_pyod": {
+  "langs": "Python 100%",
+  "kloc": 58,
+  "test_files": 105,
+  "licence_files": 1,
+  "licence_samples": [
+   "LICENSE"
+  ],
+  "ee_dirs": [],
+  "docker": []
+ }
+}

@@ -1,0 +1,36 @@
+Key,Opportunity_ID,Criterion,Score,Rationale,Evidence_IDs,Confidence
+OP01|Need,OP01,Need,4,Close duration 3-10+ days; agent adoption rising,UN001;UN013,Medium
+OP01|Unmet,OP01,Unmet,2,8+ incumbents shipped close agents in 2026,EV (F08 rows);Feature_Benchmark_Summary §3,Medium
+OP01|WTP,OP01,WTP,4,"Established paid category; funded vendors (Rillet $1B, Basis $1.15B)",Market_Landscape_Report,Medium
+OP01|Feasibility,OP01,Feasibility,3,Needs ERP integrations and accounting depth; no hands-on with incumbents,TR (TC013/TC014 not tested),Low
+OP01|OSS_Reuse,OP01,OSS_Reuse,3,Temporal/OCR reusable; no OSS close product,OS042;OS024;OS023,Medium
+OP01|Differentiation,OP01,Differentiation,2,Hard to differentiate vs incumbents' agents,CP041;CP044;CP042,Medium
+OP01|Founder_Fit,OP01,Founder_Fit,3,"Audit background helps review/evidence, less close operations",Founder profile (brief),Medium
+OP02|Need,OP02,Need,4,~8 in 10 blame waiting for data from other systems,UN001,Medium
+OP02|Unmet,OP02,Unmet,3,Horizontal tools exist; finance semantics thin,CP053;OS040,Low
+OP02|WTP,OP02,WTP,Unknown,No WTP evidence specific to finance orchestration,None,Low
+OP02|Feasibility,OP02,Feasibility,2,Connector breadth and maintenance heavy,Researcher judgment,Low
+OP02|OSS_Reuse,OP02,OSS_Reuse,4,"Temporal (TC015 Pass), LangGraph tested",TR0018;TR0017,High
+OP02|Differentiation,OP02,Differentiation,2,"Horizontal players (UiPath, n8n) well placed",CP053;OS040,Medium
+OP02|Founder_Fit,OP02,Founder_Fit,2,Limited link to audit/control expertise,Founder profile (brief),Medium
+OP03|Need,OP03,Need,4,Human approval and bounded autonomy demanded; BEC/vendor-change risk; SOX cost up,UN003;UN004;UN005;UN009;UN012,Medium
+OP03|Unmet,OP03,Unmet,3,"NL-to-rule exists (Digits, Drata); agent controls generic or vendor-internal",CP013;CP060;CP041;CP066,Medium
+OP03|WTP,OP03,WTP,3,SOX/internal cost rising (52%); automation top priority (68%),UN009,Low
+OP03|Feasibility,OP03,Feasibility,4,OPA 7/7 expected decisions incl. policy versions and agent allow-list,TR0001-TR0005,High
+OP03|OSS_Reuse,OP03,OSS_Reuse,5,"OPA/Cedar Apache-2.0, mature",OS058;OS060;License_Assessment,High
+OP03|Differentiation,OP03,Differentiation,3,Finance control library + one rule set for people and agents not seen,Feature_Benchmark_Summary,Low
+OP03|Founder_Fit,OP03,Founder_Fit,5,SOX/ITGC audit experience directly relevant,Founder profile (brief),High
+OP04|Need,OP04,Need,3,SOX testing effort rising; anomaly review burden,UN009;UN017,Medium
+OP04|Unmet,OP04,Unmet,2,"MindBridge, Optro autonomous testing, Safebooks, Diligent",CP061;CP056;CP020;CP058,Medium
+OP04|WTP,OP04,WTP,3,Audit analytics is a paid category; prices not public,CP061;CP056,Low
+OP04|Feasibility,OP04,Feasibility,3,Statistical layer easy (PyOD); auditor-grade conclusions hard,TR0007,Medium
+OP04|OSS_Reuse,OP04,OSS_Reuse,3,PyOD BSD; CISO Assistant AGPL (restricted),OS033;OS082,Medium
+OP04|Differentiation,OP04,Differentiation,2,Incumbents strong,CP061;CP056,Medium
+OP04|Founder_Fit,OP04,Founder_Fit,5,PwC audit background,Founder profile (brief),High
+OP05|Need,OP05,Need,3,Trust/audit demands strong (UN002/UN006/UN007/UN011) but V5/V6 need itself unvalidated,UN002;UN006;UN007;UN011;UN021;UN022,Low
+OP05|Unmet,OP05,Unmet,4,"No product evidences V5/V6; V1-V3 covered by Traceseal, Agent Receipts, Drata, Microsoft",Feature_Benchmark_Summary;TR0014;TR0015,Medium
+OP05|WTP,OP05,WTP,Unknown,"No pricing or spend evidence for finance-semantic verification (Agent 365 $15/user is adjacent, generic)",None,Low
+OP05|Feasibility,OP05,Feasibility,3,in-toto detected all 4 failure cases with custom layout; needs key mgmt + ERP read-back,TR0008-TR0011,Medium
+OP05|OSS_Reuse,OP05,OSS_Reuse,4,"in-toto, Rekor, OPA, obsigna all Apache-2.0",OS075;OS073;OS058;OS088,High
+OP05|Differentiation,OP05,Differentiation,4,Finance semantics + auditor packaging not seen in market,Feature_Benchmark_Summary,Low
+OP05|Founder_Fit,OP05,Founder_Fit,5,Audit + agent auditability research,Founder profile (brief),High

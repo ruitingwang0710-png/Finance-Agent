@@ -1,0 +1,18 @@
+Phase,Deliverable,Location,Notes,Status,Updated
+1.1,Research_Protocol.md,00_Research_Protocol,"Protocol, ID rules, enums, evidence rules",Done,2026-12-09
+1.1,Data schemas + Excel builder,10_Evidence/Supporting_Materials/build_scripts,"schemas.py, xlsxlib.py, build_all.py",Done,2026-12-09
+1.1,Research_Log.csv / Decision_Log.md,00_Research_Protocol,,Done,2026-12-09
+1.2,Commercial long list,01_Market_Landscape/Market_Landscape.xlsx,"71 products, status verified 2026-12-09",Done,2026-12-09
+1.2,Open-source long list,04_Open_Source_Projects/Open_Source_Project_Database.xlsx,"87 repos, git metadata + licence files",Done,2026-12-09
+1.2,License_Assessment (core licence),04_Open_Source_Projects/License_Assessment.xlsx,Core licence only,Done,2026-12-09
+1.2,Market_Landscape_Report.md,01_Market_Landscape,v0.1,Done,2026-12-09
+1.3,Feature_Taxonomy.xlsx + Feature_Definitions.md,02_Feature_Taxonomy,,Done,2026-12-09
+1.4,Shortlist (commercial + OS),01_Market_Landscape,22 CP + 19 OS,Done,2026-12-09
+1.5,Commercial desk research + reports,03_Commercial_Competitors,22 reports; 135 evidence rows,Done,2026-12-09
+1.5,Manual_Action_Required.xlsx,11_Project_Management,12 actions,Done,2026-12-09
+1.6,"OS deep dive, deployment, tests",04_Open_Source_Projects;06_Product_Testing,21 project reports; 8 projects run (7 Hands-on Done + Docling Blocked); licence components checked; Repositories manifest,Done,2026-12-09
+1.6,Test_Cases.xlsx + Test_Results.xlsx + synthetic data,06_Product_Testing,"25 test cases; 32 result rows: 11 Pass, 5 Partial, 2 Fail, 10 Blocked, 4 Not Tested",Done,2026-12-09
+1.7,Feature_Evidence_Database + matrices,05_Feature_Benchmark,"215 evidence rows (E5 33, E3 20, E2 32); matrix 336 L3 x 43 products, formula-generated; Feature_Benchmark_Summary.md",Done,2026-12-09
+1.8,"User needs DB, interview guide, report",07_User_Research,"22 needs from public sources (17 Industry Research, 2 Public Feedback, 1 Inference, 2 Unvalidated); no interviews; guide + sample plan ready",Done,2026-12-09
+1.9,Opportunity_Register + Market_Gap_Report + Commercial_vs_Open_Source,08_Market_Gap_Analysis;05_Feature_Benchmark,"Base rank OP03 3.75 > OP05 3.71 (range 3.30-3.90, WTP Unknown) > OP01 3.05 > OP02 2.94 > OP04 2.90; OP03/OP05 top-2 in all 6 weight scenarios",Done,2026-12-09
+1.10,"BAI matrix, positioning, vision, executive summary",09_Product_Strategy;11_Project_Management,"60 L2 BAI rows (prelim, no stack); 4 positioning options (A recommended, conditional); vision; executive summary; root README",Done,2026-12-09

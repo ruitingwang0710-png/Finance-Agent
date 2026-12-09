@@ -1,0 +1,79 @@
+Completing activity as failed ({'activity_id': '2', 'activity_type': 'post_journal', 'attempt': 1, 'namespace': 'default', 'task_queue': 'tc015-8e0b4c', 'workflow_id': 'close-2026-11-933239', 'workflow_run_id': '01a25b43-147f-78ef-bdb0-466bcb8b6285', 'workflow_type': 'CloseWorkflow'})
+Traceback (most recent call last):
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 409, in _handle_start_activity_task
+    result = await self._execute_activity(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 770, in _execute_activity
+    return await impl.execute_activity(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 979, in execute_activity
+    return await input.fn(*input.args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 21, in post_journal
+    raise RuntimeError("ERP timeout (simulated transient)")
+RuntimeError: ERP timeout (simulated transient)
+Completing activity as failed ({'activity_id': '2', 'activity_type': 'post_journal', 'attempt': 2, 'namespace': 'default', 'task_queue': 'tc015-8e0b4c', 'workflow_id': 'close-2026-11-933239', 'workflow_run_id': '01a25b43-147f-78ef-bdb0-466bcb8b6285', 'workflow_type': 'CloseWorkflow'})
+Traceback (most recent call last):
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 409, in _handle_start_activity_task
+    result = await self._execute_activity(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 770, in _execute_activity
+    return await impl.execute_activity(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 979, in execute_activity
+    return await input.fn(*input.args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 21, in post_journal
+    raise RuntimeError("ERP timeout (simulated transient)")
+RuntimeError: ERP timeout (simulated transient)
+Completing activity as failed ({'activity_id': '3', 'activity_type': 'post_journal', 'attempt': 1, 'namespace': 'default', 'task_queue': 'tc015-8e0b4c', 'workflow_id': 'close-2026-11-933239', 'workflow_run_id': '01a25b43-147f-78ef-bdb0-466bcb8b6285', 'workflow_type': 'CloseWorkflow'})
+Traceback (most recent call last):
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 409, in _handle_start_activity_task
+    result = await self._execute_activity(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 770, in _execute_activity
+    return await impl.execute_activity(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv4/lib/python3.13/site-packages/temporalio/worker/_activity.py", line 979, in execute_activity
+    return await input.fn(*input.args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./06_Product_Testing/Execution_Logs/OS042_Temporal/tc015_temporal_saga.py", line 23, in post_journal
+    raise ApplicationError("Counterparty ledger locked (simulated permanent)", non_retryable=True)
+temporalio.exceptions.ApplicationError: Counterparty ledger locked (simulated permanent)
+{
+ "workflow_result": {
+  "log": [
+   "2026-11:ACCR:posted",
+   "2026-11:FX:posted",
+   "failure:Counterparty ledger locked (simulated permanent)",
+   "2026-11:FX:compensated",
+   "2026-11:ACCR:compensated"
+  ],
+  "status": "failed-compensated"
+ },
+ "erp_journals": {
+  "2026-11:ACCR": 12500.0,
+  "2026-11:FX": -830.4,
+  "2026-11:FX:rev": 830.4,
+  "2026-11:ACCR:rev": -12500.0
+ },
+ "attempts": {
+  "2026-11:ACCR": 2,
+  "2026-11:FX": 3,
+  "2026-11:IC": 1
+ },
+ "net_after_compensation": 0.0,
+ "idempotent_rerun": "duplicate-ignored",
+ "history_events": 35,
+ "activity_task_failed_events_in_history": 1
+}
+RESULT: retry+compensation+idempotency as designed = True

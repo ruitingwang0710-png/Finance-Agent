@@ -1,0 +1,1 @@
+{"date": "2026-11-21", "actor": "u_ap2", "actor_role": "AP Manager", "action": "approve_payment", "vendor_id": "V008", "amount": 900.0, "prior_actions": [{"actor": "u_ap2", "action": "create_vendor", "object": "V008"}]}

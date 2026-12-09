@@ -1,0 +1,9 @@
+vendor_id,name,country,default_account,bank_account,created_by,note
+V001,Lumen Office Supplies Pte Ltd,SG,6500,DBS-001-234567-8,u_ap1,
+V002,Northgate Cloud Services Inc.,US,6200,CHASE-9988776655,u_ap1,
+V003,上海青禾物流有限公司 (Shanghai Qinghe Logistics),CN,5000,ICBC-6222-0000-1111-2222,u_ap1,
+V004,Harbor & Finch Advisory LLP,US,6400,BOFA-4455667788,u_ap1,
+V005,Meridian Components GmbH,DE,5000,DE89-3704-0044-0532-0130-00,u_ap1,
+V006,Skyline Property Mgmt,US,6100,WF-1122334455,u_ap1,
+V007,Orbit Travel Co.,US,6300,CHASE-5566778899,u_ap1,
+V008,Lumen Office Supplies Pte. Ltd.,SG,6500,OCBC-777-888999-0,u_ap2,Near-duplicate of V001 (anomalous vendor test)

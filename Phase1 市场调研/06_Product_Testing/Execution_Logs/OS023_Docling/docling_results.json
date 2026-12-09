@@ -1,0 +1,42 @@
+{
+ "TC001_invoice_1.pdf": {
+  "status": "error",
+  "sec": 2.0,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC001_invoice_2.pdf": {
+  "status": "error",
+  "sec": 0.0,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC001_invoice_3.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC001_invoice_4.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC001_invoice_5.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC002_low_quality_scan.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC003_multipage_bilingual.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ },
+ "TC004_duplicate_variant.pdf": {
+  "status": "error",
+  "sec": 0.3,
+  "error": "ProxyError('403 Forbidden (agent proxy: no rule or network setting allows this host)')"
+ }
+}
