@@ -2,6 +2,8 @@
 
 企业级财务 AI Agent 项目。当前阶段：**Phase1 市场调研**（已完成，2026-12-09）。完整交付物见 [`Phase1 市场调研/`](Phase1%20市场调研/README.md)。
 
+**Phase 1.11 研究复核与补充**（2026-12-09）已完成，位于 [`Phase1 市场调研/12_Research_Refinement/`](Phase1%20市场调研/12_Research_Refinement/Executive_Summary_v2.md)：质量复核、商业对开源逐项对比、开源复用地图、完整能力地图、澳洲/中国/美国市场、6 类客户、定位 A–E 对比。结论：没有一个定位明显胜出，待项目发起人决定定位后进入 Phase 2。下方 Phase 1 执行摘要保留原文。
+
 第三方开源仓库未包含在本仓库中，只在 [Repositories/README.md](Phase1%20市场调研/04_Open_Source_Projects/Repositories/README.md) 中以 URL 和 commit 引用。
 
 ---

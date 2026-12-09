@@ -17,7 +17,8 @@
 | 08_Market_Gap_Analysis | 机会登记表（加权评分 + 敏感性分析）、市场空白报告 |
 | 09_Product_Strategy | Build/Adopt/Integrate 矩阵、定位方案、初步产品愿景、执行摘要 |
 | 10_Evidence | 来源登记表（Source_Register.xlsx）；Supporting_Materials 中有 source_data（唯一事实来源 CSV）和 build_scripts |
-| 11_Project_Management | 待人工处理事项（MA001–MA014）、研究进度、开放问题（Q001–Q008） |
+| 11_Project_Management | 待人工处理事项（MA001–MA016）、研究进度、开放问题（Q001–Q011） |
+| 12_Research_Refinement | Phase 1.11 研究复核与补充：质量复核、覆盖矩阵、商业对开源逐项对比、开源复用地图、完整能力地图、澳洲/中国/美国市场、6 类客户、定位 A–E v2、待补研究、执行摘要 v2（从 Executive_Summary_v2.md 开始读） |
 
 ## 如何更新
 
