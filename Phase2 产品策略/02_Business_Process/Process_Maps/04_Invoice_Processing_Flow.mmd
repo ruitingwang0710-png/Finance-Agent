@@ -1,0 +1,20 @@
+%% Invoice processing (AP-A01..A05, B01, B04). Hypothesis/Reference.
+flowchart TD
+  i[Document received AP-A01] --> h[Hash + intake ID BR-01]
+  h --> t{Invoice? BR-02}
+  t -- No --> st[Route: statement/quote EX-03]
+  t -- Yes --> x[Extract fields AP-A02]
+  x --> cf{Confidence >= threshold? BR-03}
+  cf -- No --> hr[Human review EX-04]
+  cf -- Yes --> ar{Totals add up? BR-04}
+  hr --> ar
+  ar -- No --> q[Query supplier EX-05]
+  ar -- Yes --> ti{Tax invoice details BR-05/06}
+  ti -- Missing --> rq[Request within 28 days EX-06; GST credit on hold]
+  ti -- OK --> ab{ABN active & GST-registered? BR-11/13}
+  ab -- No ABN --> wh[No-ABN withholding BR-12 - qualified person confirms]
+  ab -- Mismatch --> hold[Hold EX-12]
+  ab -- OK --> dup{Duplicate? BR-17}
+  dup -- Suspect --> dh[Hold EX-02/EX-16]
+  dup -- No --> cd[Suggest coding AP-A04]
+  cd --> dr[Create DRAFT bill AP-A05 + read-back V5]

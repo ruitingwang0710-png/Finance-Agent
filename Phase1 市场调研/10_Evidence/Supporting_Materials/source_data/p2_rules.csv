@@ -1,0 +1,43 @@
+Rule ID,Rule Name,Rule Statement,Rule Type,Parameters,Process IDs,Qualified Person Required,Source ID,Research Confidence,Validation Status
+BR-01,Single capture,Each supplier document is captured once and given a unique intake ID,Policy (configurable),Intake channels,AP-A01,No,Reference practice (no external source),Medium,Pending
+BR-02,Document type,"Statements, quotes and remittances are not bills",System,Document types,AP-A01,No,Reference practice (no external source),Medium,Pending
+BR-03,Extraction confidence threshold,Fields below confidence threshold require human review,Policy (configurable),Threshold per field (default Unknown – to calibrate),AP-A02,No,Reference practice (no external source),Low,Pending
+BR-04,Arithmetic integrity,Line totals + GST = invoice total within rounding tolerance,System,Rounding tolerance (e.g. $0.05),AP-A02,No,Reference practice (no external source),Medium,Pending
+BR-05,"Tax invoice <$1,000",Must show: intended as tax invoice; seller identity; seller ABN; date; description/qty/price; GST amount or 'total price includes GST'; extent taxable,Regulatory,">$82.50 and <$1,000",AP-A03;AP-C01,Yes – BAS/tax agent for disputes,S0292,High,Pending
+BR-06,"Tax invoice ≥$1,000",Also requires buyer identity or ABN,Regulatory,"≥$1,000",AP-A03;AP-C01,Yes – BAS/tax agent for disputes,S0292,High,Pending
+BR-07,Request missing tax invoice,Supplier must provide tax invoice within 28 days of request (sales >$82.50),Regulatory,28 days,AP-A03,No,S0292,High,Pending
+BR-08,Supplier default coding,Default account/tax code per supplier; deviations flagged,Policy (configurable),Supplier→account map,AP-A04,No,Reference practice (no external source),Medium,Pending
+BR-09,Entity isolation (multi-client),A bill may only be posted to the entity whose ABN/name it is addressed to,Policy (configurable),Entity identifiers,AP-A04,No,Reference practice (no external source),Medium,Pending
+BR-10,Draft-only write,Product writes bills as DRAFT/SUBMITTED; never AUTHORISED without human approval record,Product rule (tentative),—,AP-A05,No,Reference practice (no external source),Medium,Pending
+BR-11,ABN must be active,Supplier ABN status checked against ABR at onboarding and on change,Policy (configurable),Re-check frequency,AP-B01,No,S0301,High,Pending
+BR-12,No-ABN withholding,"If no ABN quoted and payment >$75 excl GST, withhold at top rate unless an exemption applies",Regulatory,$75 excl GST threshold; top marginal rate,AP-B01;AP-C02,Yes – exemption judgement,S0293,High,Pending
+BR-13,GST registration at invoice date,GST credit only if supplier GST-registered when supply made,Regulatory,Invoice date vs GST effective date,AP-B01,Yes – edge cases,S0292;S0301,Medium,Pending
+BR-14,Verified bank details,Supplier bank details used for payment must be verified out-of-band before first use,Policy (configurable),Verification method,AP-B02,No,S0289,Medium,Pending
+BR-15,Dual control on master changes,Bank detail change requires requester ≠ approver,Policy (configurable),Roles,AP-B02;AP-B03,No,Reference practice (no external source),Medium,Pending
+BR-16,Bank details used = verified master,Payment file BSB/account must equal the verified master record at file generation,Product rule (tentative),—,AP-B03;AP-E02,No,S0300,Medium,Pending
+BR-17,Duplicate keys,Flag same supplier + invoice no.; or same supplier + amount + date within window,Policy (configurable),"Window days, similarity threshold",AP-B04,No,Reference practice (no external source),Medium,Pending
+BR-18,Match tolerance,Price/quantity variance within tolerance passes; else exception,Policy (configurable),% and $ tolerance,AP-B05;AP-B06,No,Reference practice (no external source),Medium,Pending
+BR-19,Receipt before payment,"For goods with PO, receipt required before payment approval",Policy (configurable),Categories requiring receipt,AP-B06,No,Reference practice (no external source),Low,Pending
+BR-20,Non-PO approval,Non-PO invoices require budget-owner approval,Policy (configurable),Owner map,AP-B07,No,Reference practice (no external source),Medium,Pending
+BR-21,Non-standard GST,"Imported services, mixed-use, input-taxed supplies routed to qualified person",Regulatory (judgement),Trigger categories,AP-C01,Yes,S0292,Medium,Pending
+BR-22,Capitalisation threshold,Items above policy threshold reviewed for capitalisation,Policy (configurable),Threshold (entity-specific),AP-C03,Yes – accountant,Reference practice (no external source),Low,Pending
+BR-23,Period cut-off,Expenses recognised in period incurred,Accounting policy,Cut-off date,AP-C04,Yes – accountant,Reference practice (no external source),Low,Pending
+BR-24,TPAR scope,"Contractor payments in building/construction, cleaning, courier/road freight, IT, security services reported via TPAR (due 28 Aug)",Regulatory,Industry flags,AP-C05,Yes – scope judgement,S0294,High,Pending
+BR-25,Delegation of authority,Approver limit by amount/category/entity,Policy (configurable),DoA table,AP-D01;AP-D02;AP-D03,No,Reference practice (no external source),Medium,Pending
+BR-26,Multi-level approval,Above threshold requires two approvers,Policy (configurable),Threshold,AP-D01;AP-D02,No,Reference practice (no external source),Medium,Pending
+BR-27,No self-approval,Creator/requester of bill cannot approve it; AI Agent can never approve,Product rule (tentative),—,AP-D02;AP-D04,No,Reference practice (no external source),Medium,Pending
+BR-28,SoD for payments,Person who changes supplier bank details cannot release payment to that supplier,Policy (configurable),Roles,AP-D04,No,Reference practice (no external source),Medium,Pending
+BR-29,Only authorised bills paid,Payment run may include only AUTHORISED bills not on hold,Product rule (tentative),—,AP-E01,No,Reference practice (no external source),Medium,Pending
+BR-30,Payment file integrity,File totals and record count equal approved run; hash recorded at approval,Product rule (tentative),—,AP-E02,No,S0300,Medium,Pending
+BR-31,No payment execution in v1,Product never sends instructions to bank or releases funds,"Decision (Bonnie, Phase 2A)",—,AP-E03,No,Decision Log,High,Pending
+BR-32,CoP is advisory,Close/No match results require human decision; CoP coverage of bulk files Unknown,Regulatory/industry,—,AP-E04,No,S0296,Medium,Pending
+BR-33,Paid status from evidence,Bill shown as verified-paid only when matched to bank evidence,Product rule (tentative),—,AP-F01,No,Reference practice (no external source),Medium,Pending
+BR-34,Bank match keys,"Match on amount, date window, reference/lodgement ref; batch totals split by file",Policy (configurable),"Date window, reference rules",AP-F02,No,S0300,Medium,Pending
+BR-35,Evidence sufficiency,"If no bank-issued record shows destination account, result = Insufficient Evidence (not Verified)",Product rule (tentative),—,AP-F02;AP-F03,No,S0300;S0296,Medium,Pending
+BR-36,Independent source,"Verification uses data not produced by the AI Agent (bank feed/export, Xero read-back)",Product rule (tentative),—,AP-F03,No,Reference practice (no external source),Medium,Pending
+BR-37,Statement rec frequency,Key suppliers reconciled monthly,Policy (configurable),Supplier list,AP-F05,No,Reference practice (no external source),Low,Pending
+BR-38,Returned payments,Returned payment reopens bill and freezes supplier bank details pending verification,Policy (configurable),—,AP-F06,No,S0300,Low,Pending
+BR-39,Retention,Keep records at least 5 years (longer for assets/amended assessments),Regulatory,5 years,AP-G01,No,S0295,High,Pending
+BR-40,Evidence completeness,Each paid bill links invoice→bill→approval→payment file→bank line→verification result,Product rule (tentative),Required links,AP-G02,No,Reference practice (no external source),Medium,Pending
+BR-41,Client data isolation,Firm users see only assigned clients; evidence packages per entity,Policy (configurable),Assignments,AP-G03,No,Reference practice (no external source),Medium,Pending
+BR-42,Xero API usage,"API data cannot be used to train/fine-tune/enhance AI models; respect rate limits (60/min, 5 concurrent per tenant)",Third-party terms,Daily limit by plan,All (data handling),Yes – legal review (MA015),S0299;S0297,High,Pending

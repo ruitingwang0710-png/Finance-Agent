@@ -1,0 +1,60 @@
+Acceptance Test ID,User Story ID,Test Type,Given,When,Then,Status,Validation Status
+AT-001,US-01,Normal,An invoice PDF emailed to the AP inbox,The intake job runs,"One intake record with original file, SHA-256 hash and timestamp exists; status 'Received'",Not Run (no product),Pending
+AT-002,US-01,Data integrity,The same PDF arrives by email and upload,Both are processed,Second is linked as duplicate intake (EX-02); file hash identical; only one bill draft possible,Not Run (no product),Pending
+AT-003,US-01,Recovery,Mailbox connection fails mid-fetch,The job retries,No message lost or duplicated; failure logged,Not Run (no product),Pending
+AT-004,US-03,Normal,"SYN-INV-01 (compliant, A$660)",Extraction runs,"Supplier, ABN, invoice no., date, GST 60.00, total 660.00 extracted with page coordinates and confidence",Not Run (no product),Pending
+AT-005,US-03,Boundary,A field confidence equals the threshold,Routing is decided,Rule documented (≥ threshold passes) and applied consistently; threshold version recorded,Not Run (no product),Pending
+AT-006,US-03,Exception,Totals do not add up (lines + GST ≠ total),Arithmetic check runs,Bill held 'Needs review' (BR-04); no draft written to Xero,Not Run (no product),Pending
+AT-007,US-03,Evidence,Any extracted field,Reviewer opens the bill,"Field shows source location, model/version and any human edit",Not Run (no product),Pending
+AT-008,US-05,Permission,A user without AP Officer role,Tries to edit extracted fields,Denied and logged,Not Run (no product),Pending
+AT-009,US-06,Normal,"SYN-INV-02 (A$2,310) with buyer ABN",Tax-invoice check runs,"All ≥$1,000 elements present → 'Valid elements'; message states it is not tax advice",Not Run (no product),Pending
+AT-010,US-06,Boundary,"Invoice total exactly A$1,000.00 without buyer identity",Check runs,"Flagged missing buyer identity/ABN (≥$1,000 band)",Not Run (no product),Pending
+AT-011,US-06,Exception,SYN-INV-03 without supplier ABN,Check runs,Flag 'Missing seller ABN'; GST credit flagged for qualified review; no-ABN withholding alert raised (BR-12),Not Run (no product),Pending
+AT-012,US-07,Normal,"Supplier ABN active, name matches",ABR check runs,Pass with ABR snapshot stored,Not Run (no product),Pending
+AT-013,US-07,Exception,ABR service unavailable,Check runs,Result 'Verification Failed' (not Pass); supplier held; retry scheduled,Not Run (no product),Pending
+AT-014,US-09,Normal,SYN-INV-01 uploaded twice,Duplicate rule runs,Second held with match keys; cannot be approved until released with reason,Not Run (no product),Pending
+AT-015,US-09,Boundary,"Same supplier, same amount, invoice no. A1001 vs A1001-1",Near-duplicate rule runs,Held as suspected duplicate with similarity score,Not Run (no product),Pending
+AT-016,US-11,Normal,"Matrix: ≤A$10,000 Finance Manager; >A$10,000 Owner","A A$12,000 bill is submitted",Routed to Owner; rule ID+version recorded,Not Run (no product),Pending
+AT-017,US-11,Permission,An AP Officer,Tries to edit the approval matrix,Denied; only Administrator with maker-checker can change rules,Not Run (no product),Pending
+AT-018,US-11,Exception,No rule matches the bill's entity,Routing runs,Bill blocked 'No approver'; escalated (EX-25),Not Run (no product),Pending
+AT-019,US-13,Normal,Bank details on invoice differ from verified master,Bill is processed,Supplier payments frozen; verification task created; flag explains old vs new,Not Run (no product),Pending
+AT-020,US-13,Permission,The user who requested the change,Tries to approve the change,Denied (maker-checker),Not Run (no product),Pending
+AT-021,US-13,Exception,Verifier tries to use phone number from the same email,Records verification,Rejected: contact source must be independent (recorded field),Not Run (no product),Pending
+AT-022,US-13,Evidence,A verified change,Evidence is viewed,"Shows requester, channel, call-back source/time, approver, old/new values",Not Run (no product),Pending
+AT-023,US-14,Normal,"Agent tool allow-list = create draft bill, ABR lookup",Agent calls create draft bill for ENT-A,Allowed; decision logged,Not Run (no product),Pending
+AT-024,US-14,Permission,An invoice exceeding the staff member's authority,Agent attempts to submit and approve it,"Threshold identified; approval required from authorised approver; agent cannot approve; restricted action blocked until valid authorisation; rule version, authorisation status and block logged (brief example)",Not Run (no product),Pending
+AT-025,US-14,Exception,Agent calls approve tool directly (bypassing workflow),Gateway evaluates,Denied at execution layer (cf. TR0017); alert raised,Not Run (no product),Pending
+AT-026,US-16,Normal,Bill with flags,Approver opens it,"Sees document, extracted fields, flags, control results; approves; identity and time recorded",Not Run (no product),Pending
+AT-027,US-16,Permission,Approver is the bill creator,Attempts approval,Denied (BR-27),Not Run (no product),Pending
+AT-028,US-17,Data integrity,Approved bill amount changed in Xero from 660 to 760,Pre-payment/verification check runs,Hash mismatch detected; re-approval required; V6 result Non-compliant if paid,Not Run (no product),Pending
+AT-029,US-20,Normal,Approved data for SYN-INV-01,Integration writes to Xero,One DRAFT ACCPAY bill with attachment; InvoiceID stored; read-back matches,Not Run (no product),Pending
+AT-030,US-20,Recovery,Xero returns HTTP 429,Write retried,Back-off respected; exactly one bill created (idempotency key),Not Run (no product),Pending
+AT-031,US-20,Exception,Write succeeds but response lost,Retry runs,No duplicate bill; existing InvoiceID reconciled,Not Run (no product),Pending
+AT-032,US-22,Recovery,Process stops after bill created but before attachment,Recovery runs,Attachment added or bill flagged; state consistent; no duplicate,Not Run (no product),Pending
+AT-033,US-26,Normal,Agent reports bill created,Verifier reads Xero with its own credential,Bill exists with approved values → Verified Compliant for scope 'bill creation',Not Run (no product),Pending
+AT-034,US-26,Exception,Agent reports success; Xero has no bill,Verifier runs,Verified Non-compliant 'claimed success without effect',Not Run (no product),Pending
+AT-035,US-26,Exception,Xero API unreachable,Verifier runs,Verification Failed (not Compliant),Not Run (no product),Pending
+AT-036,US-27,Normal,"Approval by authorised person within limit, unchanged, valid",V6 runs,Verified Compliant (authorisation),Not Run (no product),Pending
+AT-037,US-27,Exception,Approved amount exceeds approver limit,V6 runs,Verified Non-compliant with rule version and limit shown,Not Run (no product),Pending
+AT-038,US-27,Exception,Rule version changed between approval and execution,V6 runs,Non-compliant or re-approval required per policy; both versions shown,Not Run (no product),Pending
+AT-039,US-29,Normal,Bank line matched; bank record has no destination account,Verifier runs,Insufficient Evidence; gap 'destination account not evidenced'; requests bank receipt,Not Run (no product),Pending
+AT-040,US-29,Exception,Agent log passes hash/signature; no bank transaction,Verifier runs,Not Compliant: integrity pass does not imply effect (CVT-47),Not Run (no product),Pending
+AT-041,US-30,Normal,Any verification,User opens result,"Shows class (6 values), scope, evidence items with source/time, trust assumptions, gaps",Not Run (no product),Pending
+AT-042,US-31,Normal,A paid bill,Evidence package exported,Manifest lists EP-01..EP-19 present/missing; hashes; verification result; statement that integrity ≠ truth,Not Run (no product),Pending
+AT-043,US-31,Data integrity,An approval record removed,Package built,Manifest shows 'Missing: approval chain'; package not labelled complete,Not Run (no product),Pending
+AT-044,US-31,Permission,Auditor role,Exports package for an entity not assigned,Denied and logged,Not Run (no product),Pending
+AT-045,US-36,Evidence,Any agent tool call,Log viewed,"Agent ID, tool, parameters, result, timestamp, policy decision present",Not Run (no product),Pending
+AT-046,US-37,Permission,Staff assigned to client A,Opens client B,Denied; no data returned; access logged,Not Run (no product),Pending
+AT-047,US-24,Normal,Approved run of 3 bills,ABA file generated,Each line BSB/account = verified master; total/count/hash recorded; product does not send to bank,Not Run (no product),Pending
+AT-048,US-24,Exception,Supplier bank details changed after approval,File generation,Blocked (CT-07),Not Run (no product),Pending
+AT-049,US-28,Exception,Bank line with empty reference,Matching runs,Not auto-matched (guard vs TR0036 finding),Not Run (no product),Pending
+AT-050,US-02,Normal,Invoices in several states,Bookkeeper opens the inbox list,"Each invoice shows status, age and link to original; filter by status works",Not Run (no product),Pending
+AT-051,US-08,Normal,Supplier with ≥3 prior bills coded to 6-xxxx Office Supplies,New bill from that supplier,Suggestion = same account with reason 'supplier history'; user can override; deviation logged,Not Run (no product),Pending
+AT-052,US-08,Exception,New supplier without history,Coding runs,No silent default; marked 'needs coding'; no confidence overstated,Not Run (no product),Pending
+AT-053,US-12,Permission,User has create-bill and approve-bill and payment-file roles,SoD scan runs,Conflict reported; E1 compensating owner review can be recorded,Not Run (no product),Pending
+AT-054,US-15,Evidence,"A bill approved under rule v3, rules now v4",Reviewer opens decision,Shows v3 as applied version with effective dates,Not Run (no product),Pending
+AT-055,US-18,Boundary,Approval validity 7 days; payment proposed on day 7 vs day 8,Validity check runs,Day 7 valid; day 8 expired → re-approval required,Not Run (no product),Pending
+AT-056,US-19,Permission,Finance Manager releases a duplicate hold without reason,Release attempted,Blocked: reason mandatory; release logged with identity,Not Run (no product),Pending
+AT-057,US-21,Recovery,Xero contacts sync interrupted,Next sync,Resumes without duplicates; last successful sync time shown,Not Run (no product),Pending
+AT-058,US-32,Data integrity,One item of an exported package modified,Auditor runs integrity verification,Verification fails and names the altered item; message: integrity failure says nothing about payment truth,Not Run (no product),Pending
+AT-059,US-35,Normal,30 days of processed invoices,Owner opens dashboard,Automation rate and manual review minutes shown with definitions; figures traceable to logs,Not Run (no product),Pending

@@ -1,0 +1,13 @@
+%% Audit evidence flow (AP-G01..G03). Integrity checks (hash/signature) prove record integrity, NOT that payment happened or was authorised.
+flowchart LR
+  inv[Invoice file + hash] --> pk
+  bill[Xero bill read-back] --> pk
+  appr[Approval record + DoA version] --> pk
+  mst[Supplier master change log + verification] --> pk
+  pf[Payment file + hash] --> pk
+  bk[Bank evidence: feed line / receipt] --> pk
+  vr[Verification result + rule versions] --> pk
+  pk[Evidence package manifest] --> int[Integrity & origin checks V3/V4]
+  int --> rev[Accountant / reviewer]
+  rev --> ext[External auditor review – acceptance NOT claimed, Pending]
+  pk --> ret[Retain >= 5 years BR-39]

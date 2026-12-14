@@ -1,0 +1,29 @@
+%% As-is AP swimlane (Hypothetical, E2 growth business; varies E1–E4). No AI Agent / Control Engine / Independent Verifier exist in as-is.
+flowchart LR
+  subgraph SUP[Supplier]
+    s1[Send invoice by email/post]
+    s2[Request bank detail change]
+  end
+  subgraph AP[AP Officer / Bookkeeper]
+    a1[Download & key or OCR capture] --> a2[Code bill & GST] --> a3[Check ABN / duplicates manually]
+    a4[Prepare batch payment file]
+    a5[Bank reconciliation]
+  end
+  subgraph FM[Finance Manager / Business Owner]
+    f1[Approve bill in Xero/email]
+    f2[Authorise payment in bank portal]
+  end
+  subgraph ACC[Accountant / BAS Agent]
+    c1[Review GST/BAS, period end]
+  end
+  subgraph XS[Accounting System - Xero]
+    x1[(Bill DRAFT→AUTHORISED→PAID)]
+  end
+  subgraph BK[Banking System]
+    b1[Process payment] --> b2[Statement / bank feed]
+  end
+  s1 --> a1
+  s2 -. often by email, risk of BEC .-> a3
+  a3 --> x1 --> f1 --> a4 --> f2 --> b1
+  b2 --> a5 --> x1
+  x1 --> c1

@@ -1,0 +1,24 @@
+%% AP End-to-end Process Map (Reference/Hypothetical process – not observed customer process). IDs refer to Business_Process_Database.xlsx
+flowchart LR
+  A01[AP-A01 Receive invoice] --> A02[AP-A02 Extract data] --> A03{AP-A03 Valid tax invoice?}
+  A03 -- No --> X06[EX-06 Request tax invoice / hold GST credit]
+  A03 -- Yes --> A04[AP-A04 Code bill] --> A05[AP-A05 Draft bill in Xero]
+  A05 --> B01[AP-B01 ABN / supplier check] --> B03{AP-B03 Bank details changed?}
+  B03 -- Yes --> B02[AP-B02 Out-of-band verification + dual approval]
+  B03 -- No --> B04{AP-B04 Duplicate?}
+  B02 --> B04
+  B04 -- Suspect --> X16[EX-16 Hold for review]
+  B04 -- No --> B5{PO exists? E3}
+  B5 -- Yes --> B06[AP-B05/B06 2/3-way match]
+  B5 -- No --> B07[AP-B07 Non-PO routing]
+  B06 --> D01[AP-D01 Route approval]
+  B07 --> D01
+  D01 --> D02{AP-D02 Approved by authorised human?}
+  D02 -- No --> R[Reject / query]
+  D02 -- Yes --> E01[AP-E01 Payment run proposal] --> E02[AP-E02 Payment file generated]
+  E02 --> E03[AP-E03 Human releases payment in bank\nOUT OF PRODUCT SCOPE v1]
+  E03 --> F02[AP-F02 Match bank lines] --> F03{AP-F03 Independent verification}
+  F03 --> V1[Verified Compliant]
+  F03 --> V2[Verified Non-compliant]
+  F03 --> V3[Insufficient Evidence]
+  V1 & V2 & V3 --> G02[AP-G02 Evidence package]

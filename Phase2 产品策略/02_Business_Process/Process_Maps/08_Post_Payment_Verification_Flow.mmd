@@ -1,0 +1,17 @@
+%% Post-payment verification (AP-F01..F06). Results use Task 5 classes. Bank evidence limits per Evidence_Proof sheet.
+flowchart TD
+  bl[Bank feed / statement line] --> mt{Match to payment file/run BR-34}
+  mt -- batch total --> sp[Split by file records EX-35]
+  mt -- none in window --> np[EX-34 Not paid / pending]
+  mt -- returned --> rt[EX-36 Re-open bill]
+  mt -- matched --> amt{Amount & date = approved?}
+  sp --> amt
+  amt -- No --> nc1[Verified Non-compliant EX-37]
+  amt -- Yes --> dest{Bank-issued record shows destination BSB/account?}
+  dest -- No --> ie[Insufficient Evidence BR-35 → request bank receipt/export]
+  dest -- Yes --> vm{Destination = verified master at payment time?}
+  vm -- No --> nc2[Verified Non-compliant – possible redirection]
+  vm -- Yes --> au{Approval valid before payment? V6}
+  au -- No --> nc3[Verified Non-compliant]
+  au -- Yes --> ok[Verified Compliant for checked scope]
+  ok & nc1 & nc2 & nc3 & ie --> pkg[Evidence package]

@@ -1,0 +1,12 @@
+%% Exception handling (EX-01..EX-43). Severity routing is a Hypothesis.
+flowchart TD
+  d[Exception detected] --> c{Type}
+  c -- data quality --> apo[AP Officer fixes / queries supplier]
+  c -- tax judgement --> bas[BAS/tax agent decides - not AI]
+  c -- fraud signal: bank change, new supplier urgency, ABN mismatch --> fr[Freeze supplier payments]
+  fr --> oob[Out-of-band verification on known contact]
+  oob --> dual[Second person approves master change]
+  c -- policy breach: SoD, unapproved, altered file --> fm[Finance Manager / Owner]
+  c -- evidence gap --> iv[Independent Verifier: Insufficient Evidence]
+  apo & bas & dual & fm & iv --> log[Exception log with resolution + evidence]
+  log --> rr[Re-run controls before continuing]

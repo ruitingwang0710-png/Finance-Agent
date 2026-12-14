@@ -1,0 +1,14 @@
+R06-O01|valid approval & payment|allow=True|deny=[]|PASS
+R06-O02|approver over limit (12,000 > 10,000)|allow=False|deny=['over_limit']|PASS
+R06-O03|agent approves|allow=False|deny=['approver_not_human']|PASS
+R06-O04|creator approves own bill|allow=False|deny=['self_approval']|PASS
+R06-O05|approval older than 7 days|allow=False|deny=['approval_expired']|PASS
+R06-O06|bill changed after approval|allow=False|deny=['changed_after_approval']|PASS
+R06-O07|policy version changed|allow=False|deny=['rule_version_changed']|PASS
+R06-O08|payment line BSB differs from verified master|allow=False|deny=['payee_account_mismatch']|PASS
+R06-O09|supplier bank details not verified|allow=False|deny=['bank_details_unverified', 'payee_account_mismatch']|PASS
+R06-O10|entity outside approver scope|allow=False|deny=['entity_out_of_scope']|PASS
+R06-O11|agent approves on behalf of the user who initiated|allow=False|deny=['self_approval_agent_on_behalf']|PASS
+R06-O12|agent allowed tool|allow_tool=True|PASS
+R06-O13|agent calls approve tool|allow_tool=False|PASS
+R06-O14|agent tool on other entity|allow_tool=False|PASS

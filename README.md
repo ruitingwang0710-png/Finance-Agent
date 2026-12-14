@@ -1,6 +1,15 @@
 # Financial AI Agent
 
-企业级财务 AI Agent 项目。当前阶段：**Phase1 市场调研**（已完成，2026-12-09）。完整交付物见 [`Phase1 市场调研/`](Phase1%20市场调研/README.md)。
+企业级财务 AI Agent 项目。当前阶段：**Phase 2 产品策略与客户验证**（Phase 2A 已完成，2026-12-09；Phase 2B 进行中）。Phase 1 市场调研已于 2026-12-09 完成。
+
+**Phase 2**（本分支 `phase2`）位于 [`Phase2 产品策略/`](Phase2%20产品策略/10_Project_Management/Executive_Summary.md)：首选产品为澳洲 AP Agent（Xero 优先），MVP 未锁定，付费意愿仍为 Unknown。主要入口：
+- 执行摘要：[`10_Project_Management/Executive_Summary.md`](Phase2%20产品策略/10_Project_Management/Executive_Summary.md)
+- 决策记录 D010–D037、待解决问题 Q012–Q025：[`Decision_Log.md`](Phase2%20产品策略/10_Project_Management/Decision_Log.md)、[`Outstanding_Questions.md`](Phase2%20产品策略/10_Project_Management/Outstanding_Questions.md)
+- Phase 2B 公开资料核查（第一至三轮）：[`07_Competitor_Testing/Phase2B_Public_Evidence_Checks.md`](Phase2%20产品策略/07_Competitor_Testing/Phase2B_Public_Evidence_Checks.md)
+- 搜索与核查记录：研究日志 L0028–L0041（[`Research_Log.csv`](Phase1%20市场调研/00_Research_Protocol/Research_Log.csv)），来源登记 S0286–S0351（[`Source_Register.xlsx`](Phase1%20市场调研/10_Evidence/Source_Register.xlsx)）。Phase 2 与 Phase 1 共用同一套编号和 `source_data`，不重新分配已有编号。
+- 文档中的路径 `01_Market_Research/` 对应本仓库的 `Phase1 市场调研/`，`02_Product_Strategy/` 对应 `Phase2 产品策略/`。
+
+Phase 1 完整交付物见 [`Phase1 市场调研/`](Phase1%20市场调研/README.md)。
 
 **Phase 1.11 研究复核与补充**（2026-12-09）已完成，位于 [`Phase1 市场调研/12_Research_Refinement/`](Phase1%20市场调研/12_Research_Refinement/Executive_Summary_v2.md)：质量复核、商业对开源逐项对比、开源复用地图、完整能力地图、澳洲/中国/美国市场、6 类客户、定位 A–E 对比。结论：没有一个定位明显胜出，待项目发起人决定定位后进入 Phase 2。下方 Phase 1 执行摘要保留原文。
 

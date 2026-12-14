@@ -1,0 +1,12 @@
+%% Payment preparation (AP-E01..E04). Product boundary: prepares only; never sends to bank (BR-31).
+flowchart TD
+  s[Select AUTHORISED, not-on-hold bills BR-29] --> p[Payment proposal]
+  p --> ap{Payment run approved by human?}
+  ap -- No --> back[Revise]
+  ap -- Yes --> g[Generate ABA/batch file from approved data]
+  g --> m{Each BSB/account = verified master? BR-16}
+  m -- No --> blk[Block EX-15]
+  m -- Yes --> hsh[Record hash, count, total BR-30]
+  hsh --> dl[File handed to human]
+  dl --> bank[[Human uploads & releases in bank - OUTSIDE PRODUCT]]
+  bank --> cop[CoP advisory for single payments; bulk coverage Unknown]

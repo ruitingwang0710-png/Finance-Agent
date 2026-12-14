@@ -1,0 +1,12 @@
+RESULT|R09-B01|1:1 exact amount+reference|true
+RESULT|R09-B02|amount off by 0.01, drift 0|false
+RESULT|R09-B03|bank narrative contains invoice no. (contains, drift 0)|true
+RESULT|R09-B04|transposed invoice no. INV-1001 vs INV-1010, drift 20%|false
+RESULT|R09-B05|transposed invoice no., drift 30%|true
+RESULT|R09-B06|EMPTY bank reference with contains operator|true
+RESULT|R09-B07|date within 2-day window|true
+RESULT|R09-B08|date outside 2-day window|false
+RESULT|R09-B09|batch debit 3000 vs group total (1000+1200+800)|true
+RESULT|R09-B10|group currency MIXED vs AUD|true
+RESULT|R09-B11|different supplier, same amount, amount-only rule|true
+RESULT|R09-B12|amount drift 0.01 means 1% (fraction) not 0.01%|true

@@ -1,0 +1,15 @@
+%% Approval & control flow (AP-D01..D04). AI cannot approve (BR-27).
+flowchart TD
+  b[DRAFT bill + control results] --> r[Route by DoA BR-25]
+  r --> na{Approver found?}
+  na -- No --> e25[EX-25 Block, escalate to Business Owner]
+  na -- Yes --> sod{Approver ≠ creator/requester? BR-27}
+  sod -- No --> alt[Route to alternate EX-26; E1: compensating owner review]
+  sod -- Yes --> lv{Amount > multi-level threshold? BR-26}
+  lv -- Yes --> a2[Second approver]
+  lv -- No --> a1[Approver decision AP-D02]
+  a2 --> a1
+  a1 -- Reject --> rj[Return to AP Officer]
+  a1 -- Approve --> ev[Record identity, time, what was shown, rule versions]
+  ev --> au[(Bill AUTHORISED in Xero)]
+  au --> chk[V6 check: approval before payment, same amount, authorised person]

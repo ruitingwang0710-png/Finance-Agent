@@ -1,0 +1,38 @@
+%% To-be AP swimlane (Hypothesis – candidate design, not a confirmed MVP). AI Agent never approves and never releases payments (v1).
+flowchart LR
+  subgraph SUP[Supplier]
+    s1[Invoice / e-invoice]
+  end
+  subgraph AG[AI Agent]
+    g1[Classify & extract with source links] --> g2[Suggest coding + GST flag] --> g3[Create DRAFT bill + propose payment run]
+  end
+  subgraph CE[Control Engine]
+    c1[Policy checks: tax invoice, ABN, duplicates, bank master, DoA, SoD] --> c2{Pass?}
+    c3[Payment file check vs approved run & verified master]
+  end
+  subgraph APO[AP Officer / Bookkeeper]
+    p1[Review exceptions & low-confidence fields]
+  end
+  subgraph FM[Finance Manager / Business Owner]
+    f1[Approve bill / payment run]
+    f2[Release payment in bank - outside product]
+  end
+  subgraph ACC[Accountant / BAS Agent]
+    q1[Confirm tax/capitalisation judgements]
+  end
+  subgraph XS[Accounting System - Xero]
+    x1[(Bill & payment records)]
+  end
+  subgraph BK[Banking System]
+    b1[Bank statement / feed / receipt]
+  end
+  subgraph IV[Independent Verifier]
+    v1[Compare approval, master, file, bank evidence] --> v2[Result + evidence package]
+  end
+  s1 --> g1
+  g3 --> c1
+  c2 -- exception --> p1 --> c1
+  c2 -- tax judgement --> q1 --> c1
+  c2 -- pass --> f1 --> x1
+  x1 --> c3 --> f2 --> b1 --> v1
+  x1 --> v1

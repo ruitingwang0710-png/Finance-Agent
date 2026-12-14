@@ -1,0 +1,9 @@
+== pdf/SYN-INV-01.pdf
+INFO:root: {'issuer': 'Example Supplies Pty Ltd', 'template_name': 'example_supplies.yml', 'invoice_number': 'A1001', 'date': datetime.datetime(2026, 11, 2, 0, 0), 'amount': 660.0, 'gst': '60.00', 'supplier_abn': '12 345 678 901', 'currency': 'AUD', 'desc': 'Invoice from Example Supplies Pty Ltd'}
+== pdf/SYN-INV-02.pdf
+INFO:root: {'issuer': 'Example Supplies Pty Ltd', 'template_name': 'example_supplies.yml', 'invoice_number': 'A1002', 'date': datetime.datetime(2026, 11, 9, 0, 0), 'amount': 2310.0, 'gst': '210.00', 'supplier_abn': '12 345 678 901', 'currency': 'AUD', 'desc': 'Invoice from Example Supplies Pty Ltd'}
+== pdf/SYN-INV-03.pdf
+WARNING:invoice2data.extract.invoice_template: regexp for field supplier_abn didn't match
+INFO:root: {'issuer': 'Example Supplies Pty Ltd', 'template_name': 'example_supplies.yml', 'invoice_number': 'A1003', 'date': datetime.datetime(2026, 11, 15, 0, 0), 'amount': 330.0, 'gst': '30.00', 'currency': 'AUD', 'desc': 'Invoice from Example Supplies Pty Ltd'}
+== pdf/SYN-INV-04.pdf
+ERROR:invoice2data.api: No template for pdf/SYN-INV-04.pdf

@@ -1,0 +1,98 @@
+{
+ "T4": [
+  [
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Not Applicable",
+   "Done"
+  ],
+  "2026-12-09",
+  "34 rows; AI necessary 1 / optional 13 / not needed 20; autonomy: 4 prohibited, 11 suggest, 18 act within authorisation, 1 Not Applicable (AP-E04 CoP, bank-side; D035); no new sources (uses Phase 1 TR/feature IDs)"
+ ],
+ "T5": [
+  [
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Not Applicable",
+   "Done"
+  ],
+  "2026-12-09",
+  "26 risks / 34 controls / 38 RCM rows; 15 rule types; 49 test designs (not run); V7 reconciliation D022; tiers D023"
+ ],
+ "T6": [
+  [
+   "Done",
+   "Not Applicable",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "28 RQ; ADOPT 5/INTEGRATE 5/EXTEND 2/BUILD 11/DEFER 5; TR0033\u201337 (OPA Pass 14/14; Blnk Partial 5 findings; invoice2data Partial; OCR Blocked; ERPNext Not Run); R10 annotated; MA019"
+ ],
+ "T7": [
+  [
+   "Done",
+   "Not Applicable",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "Guide (IQ-A1..F6, 3 concept cards randomised), recruitment plan (8\u201312, quotas), EN/CN templates, tracker (12 slots, 0 done), 31 codes, H-A1..H-A7 all Pending; interviews remain MA012 (sponsor)"
+ ],
+ "T8": [
+  [
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "7 products (P0 Xero/ApprovalMax/Eftsure); 24 test cases incl. 8 verification checks; expected coverage = vendor claims only; sources S0303\u2013S0314; CP072\u2013076; R05 evidence 15 rows; MA020\u2013MA026"
+ ],
+ "T9": [
+  [
+   "Done",
+   "Not Applicable",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "40 US (Must 23/Should 6/Could 8/Won't 3); necessity Run 9/Value 7/Diff 18/Comm 3/Defer 3; 59 AT; 10 roles, SoD checks OK; Lite 17/Core 28/Ext 39 (not locked; research leans Core); 11 wireframes + flows; post-payment proposal"
+ ],
+ "T10": [
+  [
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "10 models compared (no choice); 19 price rows (12 numeric monthly, 3 Unknown, 3 Contact Sales); ROI 3 scenarios all Assumption (Base payback ~1.9 mo, Conservative not reached at 300 inv); unit cost A$2.03/0.57/0.33 per invoice (support dominates, AI 1\u20137%); 15 commercial risks (5 Pending legal); sources S0315\u2013S0319; Q020\u2013Q021; D028"
+ ],
+ "PM": [
+  [
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done",
+   "Done"
+  ],
+  "2026-12-09",
+  "Vision v1 + ICP extend Strategy v1.0 (differences recorded \u00a76); assumption register 15 (H-A1..7 kept, H-A8..15 new, all Pending); Executive_Summary answers Q1\u201322; D010\u2013D028, Q012\u2013Q021; Phase 1 rebuild + 26 Phase 2 xlsx: 0 formula errors"
+ ]
+}

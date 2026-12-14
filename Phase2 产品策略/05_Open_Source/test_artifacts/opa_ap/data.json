@@ -1,0 +1,5 @@
+{"policy":{"version":"2026-12-01.1","approval_validity_days":7},
+ "doa":{"u_fm":{"limit":10000,"entities":["ENT-A"]},"u_owner":{"limit":100000,"entities":["ENT-A","ENT-B"]},"agent_1":{"limit":1000000,"entities":["ENT-A"]}},
+ "supplier_master":{"SUP-1":{"bsb":"062-000","account":"12345678","verified":true},"SUP-2":{"bsb":"083-000","account":"87654321","verified":false}},
+ "agent_tools":{"agent_1":["xero.create_draft_bill","abr.lookup","payment.generate_file"]},
+ "agent_entities":{"agent_1":["ENT-A"]}}
